@@ -1,0 +1,3 @@
+C:/Users/1/.gemini/antigravity/scratch/undercover-hangout/build/CMakeFiles/UndercoverHangout.dir
+C:/Users/1/.gemini/antigravity/scratch/undercover-hangout/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/1/.gemini/antigravity/scratch/undercover-hangout/build/CMakeFiles/ZERO_CHECK.dir

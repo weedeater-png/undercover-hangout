@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\1\.gemini\antigravity\scratch\undercover-hangout\build\CMakeFiles\321797fcc8869752dbf0748aa1b21686\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{75F70508-E982-3CC4-B8E0-30357DDB7C95}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

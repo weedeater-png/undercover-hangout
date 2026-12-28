@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\1\.gemini\antigravity\scratch\undercover-hangout\src\undercover_hangout.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\1\.gemini\antigravity\scratch\undercover-hangout\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\1\.gemini\antigravity\scratch\undercover-hangout\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4EC1329B-DDFA-3E2F-B131-8EB1E3457FFE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
